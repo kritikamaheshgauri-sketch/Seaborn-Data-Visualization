@@ -18,6 +18,11 @@ This project demonstrates data visualization using Seaborn, a Python library use
 - Heatmap
 - Line Plot
 
+
+![Uploading image.png…]()
+
+
+
 ## Installation
 Install the required libraries:
 
